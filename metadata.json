@@ -1,0 +1,8 @@
+{
+  "name": "Almeida & Cardoso Advogados Associados — Direito de Família",
+  "description": "Planejamento estratégico de conversão, copy OAB-compliant e protótipo de landing page para Almeida & Cardoso Advogados Associados em Campinas (SP), com foco em Pacto Antenupcial, Regime de Bens e Divórcio Consensual.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
